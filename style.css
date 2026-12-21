@@ -1,1 +1,254 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eaf2ff, #dce8ff);
+    color: #172554;
+    min-height: 100vh;
+}
+
+.header {
+    background: #102a56;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.header p {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.container {
+    max-width: 1100px;
+    width: 90%;
+    margin: 45px auto;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.welcome h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.search-section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    max-width: 650px;
+    margin: 0 auto 35px;
+    box-shadow: 0 8px 30px rgba(30, 64, 175, 0.08);
+}
+
+#weatherForm {
+    display: flex;
+    gap: 12px;
+}
+
+#cityInput {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+#cityInput:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#searchBtn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#searchBtn:hover {
+    background: #1d4ed8;
+}
+
+#searchBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    text-align: center;
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.weather-content {
+    display: grid;
+    gap: 30px;
+}
+
+.current-weather {
+    background: linear-gradient(135deg, #102a56, #2563eb);
+    color: white;
+    padding: 35px;
+    border-radius: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.18);
+}
+
+.location-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #bfdbfe;
+    margin-bottom: 12px;
+}
+
+.current-info h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+#weatherDescription {
+    color: #dbeafe;
+    margin-bottom: 12px;
+}
+
+#temperature {
+    font-size: 55px;
+    font-weight: 700;
+}
+
+#temperatureRange {
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+.weather-icon {
+    font-size: 85px;
+}
+
+.forecast-section h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.forecast-card {
+    background: white;
+    border-radius: 16px;
+    padding: 22px 10px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(30, 64, 175, 0.07);
+    transition: transform 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-5px);
+}
+
+.forecast-card h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.forecast-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.forecast-card p {
+    color: #64748b;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.forecast-card strong {
+    font-size: 16px;
+    color: #1e40af;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 55px;
+    padding-bottom: 25px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 700px) {
+    .header {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .forecast-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .current-weather {
+        padding: 25px;
+    }
+
+    .weather-icon {
+        font-size: 55px;
+    }
+
+    #temperature {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 420px) {
+    #weatherForm {
+        flex-direction: column;
+    }
+
+    #searchBtn {
+        width: 100%;
+    }
+}
